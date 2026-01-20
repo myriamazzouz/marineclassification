@@ -1,0 +1,5 @@
+Desktop/marine-classifier/
+├── models/
+├── images/
+├── data/
+└── utils/
