@@ -1,0 +1,27 @@
+# Create project folder
+mkdir marine-classifier
+cd marine-classifier
+
+# Initialize git
+git init
+
+# Create .gitignore
+echo "__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+.env
+*.egg-info/
+dist/
+build/
+.DS_Store
+.ipynb_checkpoints
+streamlit.log
+*.pth
+*.pkl
+*.h5
+*.pt" > .gitignore
